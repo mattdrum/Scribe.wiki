@@ -2,7 +2,7 @@
 
 Part of the [[Home|SCRIBE 1.0 draft]]. [[QUILL-V]] [[Transport]] [[Security]]
 
-**Status: design and feasibility. Not a waveform you can put on the air, and not a conformance test.** Nothing in this part has been built into a modem or measured on the air. SCRIBE does not depend on QUILL. A transmission of SCRIBE MAY use any other digital mode that can carry the bytes.
+**Status: paused. Not in v0.1.0-alpha.** This is a design and feasibility study, not a waveform you can put on the air, and not a conformance test. Nothing in this part has been built into a modem or measured on the air. SCRIBE does not depend on QUILL. A transmission of SCRIBE MAY use any other digital mode that can carry the bytes.
 
 Where this part says "recommended", that is the target the study would build next. The MER figures are outputs of `quill/sim.py`, `quill/sim_fast.py` and `quill/vhf_calc.py`. They are not minimum requirements for an implementation. The study codec is an IRA LDPC, not the exact 5G NR base graphs named as the design choice.
 

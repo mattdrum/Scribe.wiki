@@ -1,6 +1,8 @@
 # Dictionaries
 
-Part of the [[Home|SCRIBE 1.0 draft]]. [[Lexicon]] [[Equipment-Dictionary]] [[Starter-Pack]] [[Maps]] [[Registry]] [[Samples-Gallery]]
+Part of the [[Home|SCRIBE 1.0 draft]]. [[Lexicon]] [[Equipment-Dictionary]] [[Starter-Pack]] [[Maps]] [[Registry]] [[Samples-Gallery]] [[Alpha]]
+
+**v0.1.0-alpha.** The template library is unsigned and app-bundled only. Update the app to get a new library. Alpha apps refuse separate downloads, imported packs and over-the-air library objects. Retrieving dictionaries or packs over RF, and quarantine and provisional installs, are specified in SPEC §32.3.1 but are not implemented in this alpha.
 
 ## 32. Dictionaries: registry, manifest and updates; places, forms, weather, phrase book (x chunk, ext id 68, capability bit 262144)
 

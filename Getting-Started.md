@@ -1,6 +1,8 @@
 # Getting Started
 
-Part of the [[Home|SCRIBE 1.0 draft]]. [[File-Format]] [[Opcodes]] [[Mismatch-Policy]] [[Samples-Gallery]]
+Part of the [[Home|SCRIBE 1.0 draft]]. [[File-Format]] [[Opcodes]] [[Mismatch-Policy]] [[Samples-Gallery]] [[Alpha]]
+
+**[v0.1.0-alpha is out](https://github.com/mattdrum/Scribe/releases/tag/v0.1.0-alpha).** Download installers, see what is included and read the known limits on the [[Alpha]] page, or open the [browser preview](https://mattdrum.github.io/Scribe/).
 
 ## 1. Design principles
 

@@ -11,8 +11,17 @@ The receiver already has the font, the palette and the symbol library. The file 
 **What if my receiver is older than the file?**
 It draws what it understands, names the mismatch, and suggests an upgrade. It does not refuse the message because a library or the core version is newer. See [[Mismatch-Policy]].
 
+**Where do I get the alpha?**
+**[v0.1.0-alpha is out](https://github.com/mattdrum/Scribe/releases/tag/v0.1.0-alpha)** as a GitHub pre-release. Installers and known limits are on the [[Alpha]] page. There is also a [browser preview](https://mattdrum.github.io/Scribe/).
+
+**What is not in the alpha?**
+Dictionary and regional-pack expansion, SMPL, retrieving dictionaries or packs over RF (and quarantine or provisional installs), QUILL (paused), and a bundled POTA park list. See [[Alpha]].
+
+**Why are town and city names so large on some maps?**
+Reference-map place labels (town, county and state names) are sized in map units, so they grow with the map's zoom and can be oversized on zoomed-in template maps. A fix is coming after the alpha.
+
 **Does QUILL exist as a modem?**
-No. [[QUILL-HF]] and [[QUILL-V]] are a design and a feasibility study. SCRIBE messages can ride any digital mode that carries bytes, or the [[Transport]] framing on a packet link.
+No. QUILL is paused and is not in the alpha. [[QUILL-HF]] and [[QUILL-V]] are a design and a feasibility study. SCRIBE messages can ride any digital mode that carries bytes, or the [[Transport]] framing on a packet link.
 
 **Can I send music?**
 The audio operators can describe a tune, and the receiver synthesizes it. On an amateur frequency the service rules on music still apply. See [[Security]].

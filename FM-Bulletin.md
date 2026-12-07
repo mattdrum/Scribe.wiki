@@ -4,7 +4,7 @@ Part of the [[Home|SCRIBE 1.0 draft]]. [[QUILL-V]] [[Transport]] [[References-an
 
 A SCRIBE document sent over a VHF or UHF FM voice channel. The phone sits against the handheld's speaker and microphone, or a cable or Digirig carries the same audio and the radio keys by VOX. This is a **bulletin** to other amateur stations. It is not a broadcast.
 
-It is not [[QUILL-V]]. QUILL-V is a design study. This page is the waveform the viewer actually sends. The normative text is section 33 of `spec/scribe-1.0.md`.
+It is not [[QUILL-V]]. QUILL-V is a design study and is not in the alpha. This page is the waveform the viewer actually sends. It is in [[Alpha|v0.1.0-alpha]], tested on simulated FM and acoustic channels, not yet on a real radio. The normative text is section 33 of `spec/scribe-1.0.md`.
 
 ## What goes on the air
 

@@ -1,3 +1,5 @@
+**[v0.1.0-alpha is out](https://github.com/mattdrum/Scribe/releases/tag/v0.1.0-alpha)**
+[[Alpha]]
 [[Home]]
 [[Getting-Started]]
 [[File-Format]]

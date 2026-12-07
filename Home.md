@@ -2,10 +2,13 @@
 
 **Symbolic Compact Radio Instruction-Based Exchange**, draft 1.0.
 
+**[v0.1.0-alpha is out](https://github.com/mattdrum/Scribe/releases/tag/v0.1.0-alpha).** This is a pre-release of the format, the Python and Rust decoders, and the viewer/editor app. [Download the release](https://github.com/mattdrum/Scribe/releases/tag/v0.1.0-alpha) for Windows, macOS on Apple silicon, Linux, Android, and a web viewer bundle. Installers, what is in the alpha and its known limits are on the [[Alpha]] page. A [browser preview](https://mattdrum.github.io/Scribe/) is also up.
+
 Like stage 0 for the Starship: most of the complexity is on the ground. The receiver already holds the fonts, the symbols, the dictionary, the renderer and the synthesizer. The payload is the instructions.
 
 A receiver that lacks a library, a dictionary, a map layer or a newer grammar still draws what it can, says what it could not, and suggests an upgrade.
 
+- [[Alpha]]
 - [[Getting-Started]]
 - [[File-Format]]
 - [[Opcodes]]
@@ -31,7 +34,7 @@ A receiver that lacks a library, a dictionary, a map layer or a newer grammar st
 - [[FAQ]]
 - [[Glossary]]
 
-The normative text is the SCRIBE 1.0 draft in the code repository (`spec/`). These pages are that text, split up. QUILL is a design and feasibility study, not an on-air mode.
+The normative text is the SCRIBE 1.0 draft in the code repository (`spec/`). These pages are that text, split up. QUILL is paused and is not in the alpha. It is a design and feasibility study, not an on-air mode.
 
 ![SCRIBE hero: a QSL card with a schematic, an imagery-and-contour map, splines, a chart and a table](https://raw.githubusercontent.com/mattdrum/Scribe/main/samples/hero/hero.png)
 

@@ -1,6 +1,8 @@
 # QUILL V
 
-Part of the [[Home|SCRIBE 1.0 draft]]. [[QUILL-HF]] [[Transport]]
+Part of the [[Home|SCRIBE 1.0 draft]]. [[QUILL-HF]] [[Transport]] [[Alpha]]
+
+**Status: paused. Not in v0.1.0-alpha.** This page is a design study. Nothing here has been built into a modem or measured on the air.
 
 ## QUILL-V: VHF/UHF variants (merged; same 12 B overhead and airtime conventions)
 Here the sensitivities are design targets. The B2 weak-signal assumption of 4.5 dB Eb/N0 for 64-FSK with a GF(64) code is conservative next to the HF results, where binary 16-FSK reached 4.9 dB simulated and the CM limit for 64-FSK at r 1/2 is 1.1 dB.
