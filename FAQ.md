@@ -18,7 +18,7 @@ It draws what it understands, names the mismatch, and suggests an upgrade. It do
 Dictionary and regional-pack expansion, SMPL, retrieving dictionaries or packs over RF (and quarantine or provisional installs), QUILL (paused), and a bundled POTA park list. See [[Alpha]].
 
 **Why are town and city names so large on some maps?**
-Reference-map place labels (town, county and state names) are sized in map units, so they grow with the map's zoom and can be oversized on zoomed-in template maps. A fix is coming after the alpha.
+Reference-map place labels (town, county and state names) are sized in map units, so they grow with the map's zoom and can be oversized on zoomed-in template maps. The v0.1.0-alpha binaries still have this limit. It is fixed on main in [PR #152](https://github.com/mattdrum/Scribe/pull/152) and will ship in the next build.
 
 **Does QUILL exist as a modem?**
 No. QUILL is paused and is not in the alpha. [[QUILL-HF]] and [[QUILL-V]] are a design and a feasibility study. SCRIBE messages can ride any digital mode that carries bytes, or the [[Transport]] framing on a packet link.

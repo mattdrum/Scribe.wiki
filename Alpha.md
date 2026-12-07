@@ -65,7 +65,7 @@ The arm64 APK is signed with a disposable test key from that build. A later buil
 - A referenced message (reply or correction) is shown on its own, without threading.
 - Credits are on the app's About screen only. The Python reference renderer still paints a credit plate.
 - Resource-limit gaps: input length is not capped by the decoders, and limits count operations rather than seconds. A REPEAT that still fits the step budget can draw up to the 100,000-command cap, which takes about 3 s in the Python renderer. Embedded raster images are bounded only by Pillow or the webview.
-- Reference-map place labels (town, county and state names) are sized in map units, so they grow with the map's zoom and can be oversized on zoomed-in template maps. A fix is coming after the alpha.
+- Reference-map place labels (town, county and state names) are sized in map units, so they grow with the map's zoom and can be oversized on zoomed-in template maps. The v0.1.0-alpha binaries still have this limit. It is fixed on main in [PR #152](https://github.com/mattdrum/Scribe/pull/152) and will ship in the next build.
 - Unknown lower-case chunks are kept by the Rust editor so a file saves back byte for byte; a viewer skips them, as the specification requires.
 
 The normative text remains the SCRIBE 1.0 draft in the code repository (`spec/`). These wiki pages are that text, split up. Experimental sections may still change; see `ROADMAP.md` in the repository.
